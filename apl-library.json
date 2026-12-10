@@ -3,7 +3,7 @@
  "package": "pycln",
  "version": "1.0.0",
  "title": "مكتبة pycln للغة APL",
- "description": "مكتبة pycln للغة APL. كلمات عربية للغة APL تلف حزمة pycln.",
+ "description": "إزالة الاستيرادات غير المستخدمة بأسماء عربية: التحليل وإعادة الكتابة.",
  "entry": "pycln_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
